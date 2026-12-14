@@ -87,18 +87,11 @@ function App() {
       <div className="container">
         <h2>About Me</h2>
         <p>
-          Hi, I'm Patrick Lee, an aspiring software engineer with a degree in
-          Electrical Engineering and Computer Sciences from UC Berkeley. I'm
-          passionate about programming especially in the areas of computer
-          graphics, iOS development, and 3D reconstruction.
-        </p>
-        <p>
-          This past summer, I was a software engineer intern at Life Stages,
-          where I helped develop the MVP for Align, a personalized mind-body
-          wellness app. During this experience, I gained hands-on skills in iOS
-          and mobile development, including implementing the MVVM
-          (Model-View-ViewModel) architecture and integrating backend services
-          using Firebase.
+          Hi, I'm Patrick Lee, a software engineer at Google on the Android
+          Automotive team and an Electrical Engineering and Computer Sciences
+          graduate from UC Berkeley. Previously, I interned as a software
+          engineer at Life Stages, where I helped develop Align, a personalized
+          mind-body wellness iOS app.
         </p>
 
         <h2>Projects</h2>
